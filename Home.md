@@ -1,6 +1,8 @@
 Welcome to the SirenOfShame wiki!
 
 ## What Is It? ##
+A devious solution for keeping your team from breaking the build ... while simultaneously giving the illusion of making the project more fun.
+
 Siren of shame is a [build monitor](http://sirenofshame.com/buildmonitor) that connects to:
 
 * TFS (2008, 2010)
