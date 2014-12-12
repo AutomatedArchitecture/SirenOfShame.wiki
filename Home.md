@@ -1,8 +1,6 @@
 Welcome to the SirenOfShame wiki!
 
 ## What Is It? ##
-A devious solution for keeping your team from breaking the build ... while simultaneously giving the illusion of making the project more fun.
-
 Siren of shame is a [build monitor](http://sirenofshame.com/buildmonitor) that connects to:
 
 * TFS (2008, 2010)
@@ -31,7 +29,7 @@ It's also an API for an optional USB siren that is available for purchase at htt
 * Pops up modal or tray alerts (configurable)
 
 ## How To's ##
-Check out some posts from our [blog](http://sirenofshame.blogspot.com/):
+How-to articles from our [blog](http://sirenofshame.blogspot.com/):
 
 * [How to connect a siren to a raspberry pi via Node.js](http://sirenofshame.blogspot.com/2014/07/raspberry-pi-powered-siren-of-shame-via.html)
 * [How to Add Support for a new CI Server to Siren of Shame](http://sirenofshame.blogspot.com/2013/06/how-to-add-support-for-new-ci-server-to.html)
