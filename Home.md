@@ -30,6 +30,15 @@ It's also an API for an optional USB siren that is available for purchase at htt
 * Plays audio (e.g. sad trombone) for various build events
 * Pops up modal or tray alerts (configurable)
 
+## How To's ##
+Check out some posts from our [blog](http://sirenofshame.blogspot.com/):
+
+* [How to connect a siren to a raspberry pi via Node.js](http://sirenofshame.blogspot.com/2014/07/raspberry-pi-powered-siren-of-shame-via.html)
+* [How to Add Support for a new CI Server to Siren of Shame](http://sirenofshame.blogspot.com/2013/06/how-to-add-support-for-new-ci-server-to.html)
+* [How to report errors](http://sirenofshame.blogspot.com/2012/01/how-to-report-errors.html)
+* [How to build your own Siren client](http://sirenofshame.blogspot.com/2011/09/introduction-to-siren-of-shame-device.html)
+* [How to connect to TFS Online](http://sirenofshame.blogspot.com/2014/04/visual-studio-online.html)
+
 ## For more information ##
 * [Siren of Shame Website](http://sirenofshame.com/)
 * [Features](http://sirenofshame.com/features)
