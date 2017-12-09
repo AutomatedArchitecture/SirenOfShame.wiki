@@ -2,23 +2,23 @@ To configure Siren of Shame to connect to Visual Studio Team Services you'll nee
 
 1. Log in to VSTS and click Security from the menu in the top right
 
-    ![vsts menu top right screenshot](//raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/1-security.png)
+    ![vsts menu top right screenshot](https://raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/1-security.png)
 
 1. Click "Add" under Personal access tokens
 1. Enter `sirenofshame` under Description
 1. Under Authorized Scopes select "Selected scopes" and  "Build (read)"
 
 
-    ![Personal access token screenshot](//raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/2-pat.png)
+    ![Personal access token screenshot](https://raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/2-pat.PNG)
 
 1. Click "Create token"
 1. Copy the resulting token to the clipboard
 
-    ![Results os creating personal access token screenshot](//raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/3-pat-result.png)
+    ![Results os creating personal access token screenshot](https://raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/3-pat-result.PNG)
 
 1. In Siren of Shame add a new Microsoft TFS 2015+ build with these values:
     * Url: https://[mysite].visualstudio.com
     * Username: `sirenofshame` (or whatever you entered for step 3)
     * Password: The value you were given in step 6
 
-    ![Siren of shame add server screenshot](//raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/4-sos-screenshot.png)
+    ![Siren of shame add server screenshot](https://raw.githubusercontent.com/wiki/AutomatedArchitecture/SirenOfShame/vsts/4-sos-screenshot.PNG)
