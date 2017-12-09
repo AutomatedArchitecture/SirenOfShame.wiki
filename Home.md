@@ -35,7 +35,7 @@ How-to articles from our [blog](http://sirenofshame.blogspot.com/):
 * [How to Add Support for a new CI Server to Siren of Shame](http://sirenofshame.blogspot.com/2013/06/how-to-add-support-for-new-ci-server-to.html)
 * [How to report errors](http://sirenofshame.blogspot.com/2012/01/how-to-report-errors.html)
 * [How to build your own Siren client](http://sirenofshame.blogspot.com/2011/09/introduction-to-siren-of-shame-device.html)
-* [How to connect to VSTS](/vsts)
+* [How to connect to VSTS](vsts)
 
 ## For more information ##
 * [Siren of Shame Website](http://sirenofshame.com/)
